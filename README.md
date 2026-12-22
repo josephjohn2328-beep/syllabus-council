@@ -1,2 +1,3 @@
-# syllabus-council
-Syllabus Council, built with GoodBuild
+# Syllabus Council
+
+Built with [GoodBuild](https://goodbuildit.xyz). Edits made in GoodBuild are pushed here automatically.
